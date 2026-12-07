@@ -153,3 +153,14 @@ We take security seriously. If you discover a vulnerability, please report it re
 - Allow up to 90 days before public disclosure
 
 See [SECURITY.md](SECURITY.md) for our full policy.
+
+
+## Contributing
+1. Fork the repository
+2. Create feature branch: `git checkout -b feature/xxx`
+3. Commit your changes
+4. Open a Pull Request
+## Support
+Open an issue for bug reports or feature requests.
+## License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg) © romerotracy278
