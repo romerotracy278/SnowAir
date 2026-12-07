@@ -142,3 +142,14 @@ SnowAir 是本地工具，默认不上传任何截图或文本；联网仅用于
 
 [releases-link]: https://github.com/CM-idea/SnowAir/releases
 [issues-link]: https://github.com/CM-idea/SnowAir/issues
+
+## Security Policy
+
+We take security seriously. If you discover a vulnerability, please report it responsibly.
+
+### Reporting a Vulnerability
+- Email: security@example.com
+- Include: description, steps to reproduce, potential impact, suggested fix
+- Allow up to 90 days before public disclosure
+
+See [SECURITY.md](SECURITY.md) for our full policy.
